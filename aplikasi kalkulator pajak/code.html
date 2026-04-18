@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kalkulator Pajak Hiburan</title>
+<!-- Google Fonts: Plus Jakarta Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#181c23",
+                        "surface-container": "#e8f1e0",
+                        "tertiary": "#016a60",
+                        "on-primary-fixed": "#002201",
+                        "outline-variant": "#bccbb4",
+                        "tertiary-container": "#4ea095",
+                        "surface-dim": "#d4ddcc",
+                        "secondary": "#5b5e68",
+                        "primary-fixed-dim": "#56e24b",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#006e08",
+                        "background": "#f3fceb",
+                        "secondary-fixed-dim": "#c3c6d1",
+                        "surface-container-low": "#eef7e5",
+                        "primary-container": "#00aa13",
+                        "surface-container-highest": "#dce5d5",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#dfe2ed",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#00322c",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#ebf4e3",
+                        "tertiary-fixed": "#9ff2e4",
+                        "surface-bright": "#f3fceb",
+                        "secondary-container": "#dcdfea",
+                        "on-secondary-fixed-variant": "#434750",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#5f636c",
+                        "surface-tint": "#006e08",
+                        "inverse-primary": "#56e24b",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-background": "#161e13",
+                        "primary-fixed": "#76ff66",
+                        "on-tertiary-fixed": "#00201c",
+                        "surface-variant": "#dce5d5",
+                        "inverse-surface": "#2b3327",
+                        "outline": "#6d7b67",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#f3fceb",
+                        "on-surface": "#161e13",
+                        "on-primary-fixed-variant": "#005304",
+                        "tertiary-fixed-dim": "#84d5c8",
+                        "on-tertiary-fixed-variant": "#005048",
+                        "on-surface-variant": "#3e4a39",
+                        "on-primary-container": "#003402",
+                        "surface-container-high": "#e2ebda"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans", "sans-serif"],
+                        "body": ["Plus Jakarta Sans", "sans-serif"],
+                        "label": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["3.5rem", { lineHeight: "4rem", letterSpacing: "-0.02em" }],
+                        "display-md": ["2.8125rem", { lineHeight: "3.25rem", letterSpacing: "-0.02em" }],
+                        "display-sm": ["2.25rem", { lineHeight: "2.75rem" }],
+                        "headline-lg": ["2rem", { lineHeight: "2.5rem" }],
+                        "headline-md": ["1.75rem", { lineHeight: "2.25rem" }],
+                        "headline-sm": ["1.5rem", { lineHeight: "2rem" }],
+                        "title-lg": ["1.375rem", { lineHeight: "1.75rem", fontWeight: "500" }],
+                        "title-md": ["1rem", { lineHeight: "1.5rem", fontWeight: "500", letterSpacing: "0.01em" }],
+                        "title-sm": ["0.875rem", { lineHeight: "1.25rem", fontWeight: "500", letterSpacing: "0.01em" }],
+                        "body-lg": ["1rem", { lineHeight: "1.5rem" }],
+                        "body-md": ["0.875rem", { lineHeight: "1.25rem" }],
+                        "body-sm": ["0.75rem", { lineHeight: "1rem" }],
+                        "label-lg": ["0.875rem", { lineHeight: "1.25rem", fontWeight: "500" }],
+                        "label-md": ["0.75rem", { lineHeight: "1rem", fontWeight: "500" }],
+                        "label-sm": ["0.6875rem", { lineHeight: "1rem", fontWeight: "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Base styles from design system */
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .material-symbols-outlined[data-weight="fill"] { font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen relative overflow-x-hidden">
+<!-- Ambient Background Accent (Organic Editorialism) -->
+<div class="fixed top-0 left-0 w-full h-[442px] bg-gradient-to-b from-surface-tint/5 to-transparent pointer-events-none -z-10"></div>
+<!-- Top Navigation Shell (Task-Focused Header) -->
+<header class="sticky top-0 z-50 flex justify-between items-center w-full px-6 py-4 bg-surface/80 backdrop-blur-[20px]">
+<button class="p-2 -ml-2 rounded-full text-primary hover:bg-surface-container transition-colors focus:outline-none focus:ring-2 focus:ring-primary/20">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<span class="font-headline font-bold tracking-tight text-title-md text-primary">Kalkulator Pajak</span>
+<div class="w-10"></div> <!-- Spacer for center alignment -->
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-2xl mx-auto px-6 py-8 flex flex-col gap-10 pb-24">
+<!-- Hero Title Section -->
+<section class="flex flex-col gap-2">
+<h1 class="font-headline font-extrabold text-display-sm text-on-surface tracking-tight">Pajak Hiburan</h1>
+<p class="font-body text-body-lg text-on-surface-variant max-w-md">Estimasi kewajiban pajak hiburan Anda dengan cepat, akurat, dan transparan.</p>
+</section>
+<!-- Form Section -->
+<section class="bg-surface-container-low rounded-[1.5rem] p-6 flex flex-col gap-6 relative">
+<!-- Input: Gross Income -->
+<div class="flex flex-col gap-2">
+<label class="font-label text-title-sm font-semibold text-on-surface" for="gross-income">Pendapatan Kotor</label>
+<div class="relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 text-title-md font-bold text-on-surface-variant">Rp</span>
+<input class="w-full bg-surface-container-high rounded-md py-4 pl-12 pr-4 font-body text-body-lg text-on-surface border-transparent focus:border-transparent focus:bg-surface-container-lowest focus:ring-2 focus:ring-outline-variant/50 transition-all placeholder:text-on-surface-variant/50" id="gross-income" placeholder="0" type="text" value="50.000.000"/>
+</div>
+</div>
+<!-- Input: Number of Tickets -->
+<div class="flex flex-col gap-2">
+<label class="font-label text-title-sm font-semibold text-on-surface" for="ticket-count">Jumlah Tiket Terjual</label>
+<div class="relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant material-symbols-outlined">local_activity</span>
+<input class="w-full bg-surface-container-high rounded-md py-4 pl-12 pr-4 font-body text-body-lg text-on-surface border-transparent focus:border-transparent focus:bg-surface-container-lowest focus:ring-2 focus:ring-outline-variant/50 transition-all placeholder:text-on-surface-variant/50" id="ticket-count" placeholder="0" type="text" value="1.000"/>
+</div>
+</div>
+<!-- Input: Tax Rate % -->
+<div class="flex flex-col gap-2">
+<label class="font-label text-title-sm font-semibold text-on-surface" for="tax-rate">Tarif Pajak</label>
+<div class="relative">
+<input class="w-full bg-surface-container-high rounded-md py-4 px-4 font-body text-body-lg text-on-surface border-transparent focus:border-transparent focus:bg-surface-container-lowest focus:ring-2 focus:ring-outline-variant/50 transition-all placeholder:text-on-surface-variant/50" id="tax-rate" placeholder="0" type="text" value="10"/>
+<span class="absolute right-4 top-1/2 -translate-y-1/2 text-title-md font-bold text-on-surface-variant">%</span>
+</div>
+</div>
+<!-- Calculate Button -->
+<button class="mt-4 w-full bg-primary text-on-primary rounded-full py-4 px-8 font-headline text-title-md font-bold text-center hover:bg-primary-container active:scale-[0.98] transition-all shadow-[0_8px_16px_-4px_rgba(0,110,8,0.2)]">
+                Hitung Pajak
+            </button>
+</section>
+<!-- Result Card (Prominent overlapping element) -->
+<section class="bg-surface-container-lowest rounded-[1.5rem] p-8 shadow-[0_24px_24px_-4px_rgba(22,30,19,0.06)] relative overflow-hidden">
+<!-- Decorative Gradient Top Bar -->
+<div class="absolute top-0 left-0 w-full h-[6px] bg-gradient-to-r from-primary to-primary-container"></div>
+<p class="font-label text-title-sm text-on-surface-variant mb-2">Estimasi Pajak Terutang</p>
+<!-- Result Value -->
+<div class="flex items-baseline gap-2">
+<span class="font-headline text-headline-sm font-bold text-primary">Rp</span>
+<span class="font-headline text-display-md font-extrabold bg-gradient-to-br from-primary to-primary-container text-transparent bg-clip-text tracking-tighter">5.000.000</span>
+</div>
+<!-- Contextual Note -->
+<div class="mt-6 flex items-start gap-2 text-body-sm text-on-surface-variant bg-surface px-4 py-3 rounded-lg border border-outline-variant/15">
+<span class="material-symbols-outlined text-[18px] text-primary mt-0.5">info</span>
+<span class="font-body leading-relaxed">Nilai ini merupakan estimasi berdasarkan tarif 10% yang berlaku. Silakan lanjutkan untuk proses pelaporan resmi.</span>
+</div>
+</section>
+</main>
+</body></html>

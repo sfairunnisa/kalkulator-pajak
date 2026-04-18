@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Paser Tax Hub - Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed": "#181c23",
+                        "surface-container": "#e8f1e0",
+                        "tertiary": "#016a60",
+                        "on-primary-fixed": "#002201",
+                        "outline-variant": "#bccbb4",
+                        "tertiary-container": "#4ea095",
+                        "surface-dim": "#d4ddcc",
+                        "secondary": "#5b5e68",
+                        "primary-fixed-dim": "#56e24b",
+                        "surface-container-lowest": "#ffffff",
+                        "primary": "#006e08",
+                        "background": "#f3fceb",
+                        "secondary-fixed-dim": "#c3c6d1",
+                        "surface-container-low": "#eef7e5",
+                        "primary-container": "#00aa13",
+                        "surface-container-highest": "#dce5d5",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#dfe2ed",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#00322c",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#ebf4e3",
+                        "tertiary-fixed": "#9ff2e4",
+                        "surface-bright": "#f3fceb",
+                        "secondary-container": "#dcdfea",
+                        "on-secondary-fixed-variant": "#434750",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#5f636c",
+                        "surface-tint": "#006e08",
+                        "inverse-primary": "#56e24b",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-background": "#161e13",
+                        "primary-fixed": "#76ff66",
+                        "on-tertiary-fixed": "#00201c",
+                        "surface-variant": "#dce5d5",
+                        "inverse-surface": "#2b3327",
+                        "outline": "#6d7b67",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#f3fceb",
+                        "on-surface": "#161e13",
+                        "on-primary-fixed-variant": "#005304",
+                        "tertiary-fixed-dim": "#84d5c8",
+                        "on-tertiary-fixed-variant": "#005048",
+                        "on-surface-variant": "#3e4a39",
+                        "on-primary-container": "#003402",
+                        "surface-container-high": "#e2ebda"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .bg-gradient-primary { background: linear-gradient(135deg, #006e08 0%, #00aa13 100%); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen pb-24 relative overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-6 py-4 sticky top-0 z-50 bg-[#F3FCEB]/80 dark:bg-[#161E13]/80 backdrop-blur-[20px] rounded-b-[2rem] shadow-[0_24px_24px_-4px_rgba(22,30,19,0.06)] bg-[#EEF7E5] dark:bg-[#1A2416]">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden flex items-center justify-center">
+<img alt="Avatar" class="w-full h-full object-cover" data-alt="Portrait of a smiling Paser resident, warm lighting, professional headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvjhXhLdNt6wTiLu7bmBRkcGycoHmMPfsuZrp-rhy1RW3ayBPxAFKUzJv3kLeZ445XSHGyXl0g-r6XGr_r5VILWUhyyBucFYHUNq71PYmqA6_vNNRLhvbZitB_oZ2SKnrjbJdSPUXcr6AeeSP0u7N31HjZH5WvpjtX36yQQ_-U_JezYnFtY5m0f18aDB1z4Up1m_oOqwl_xoFnj9GAV9lniZFVuDsAlFarcFwfJg-aJTfzHEBK6My0LEujRfTl8P2qkdRT_xaKGL0"/>
+</div>
+<div>
+<p class="text-sm text-on-surface-variant font-medium">Selamat Datang,</p>
+<h1 class="font-['Plus_Jakarta_SANS'] font-bold tracking-tight text-display-md text-[#006E08] dark:text-[#00AA13] text-xl font-black tracking-tighter">Budi Santoso</h1>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-[#006E08] dark:text-[#00AA13] hover:opacity-80 transition-opacity scale-95 active:duration-150">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="px-6 py-8 flex flex-col gap-8">
+<!-- Welcome Banner / Total Tax Overview -->
+<section class="bg-gradient-primary rounded-[2rem] p-6 text-on-primary shadow-lg relative overflow-hidden">
+<div class="absolute inset-0 bg-black/10"></div>
+<div class="relative z-10 flex flex-col gap-4">
+<div>
+<p class="text-sm font-medium opacity-90">Total Tagihan Pajak Anda</p>
+<h2 class="text-3xl font-extrabold tracking-tight mt-1">Rp 1.250.000</h2>
+</div>
+<div class="flex items-center gap-2 text-sm font-medium bg-white/20 w-fit px-3 py-1.5 rounded-full backdrop-blur-sm">
+<span class="material-symbols-outlined text-sm" data-icon="warning">warning</span>
+                    Jatuh tempo 30 September 2024
+                </div>
+<button class="bg-surface-container-lowest text-primary font-bold py-3 px-6 rounded-full w-full mt-2 hover:bg-surface-container transition-colors shadow-sm">
+                    Bayar Sekarang
+                </button>
+</div>
+<!-- Decorative Element -->
+<div class="absolute -bottom-8 -right-8 w-32 h-32 bg-white/10 rounded-full blur-2xl"></div>
+</section>
+<!-- Services Grid -->
+<section class="bg-surface-container-low rounded-[2rem] p-6">
+<h3 class="text-lg font-bold text-on-surface mb-6">Layanan Pajak Paser</h3>
+<div class="grid grid-cols-4 gap-y-6 gap-x-4">
+<!-- Pajak Hiburan -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-14 h-14 rounded-[1.5rem] bg-surface-container-lowest flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined text-2xl" data-icon="movie">movie</span>
+</div>
+<span class="text-xs font-semibold text-center text-on-surface-variant leading-tight">Hiburan</span>
+</div>
+<!-- Pajak Reklame -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-14 h-14 rounded-[1.5rem] bg-surface-container-lowest flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined text-2xl" data-icon="campaign">campaign</span>
+</div>
+<span class="text-xs font-semibold text-center text-on-surface-variant leading-tight">Reklame</span>
+</div>
+<!-- Pajak Parkir -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-14 h-14 rounded-[1.5rem] bg-surface-container-lowest flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined text-2xl" data-icon="local_parking">local_parking</span>
+</div>
+<span class="text-xs font-semibold text-center text-on-surface-variant leading-tight">Parkir</span>
+</div>
+<!-- Pajak PBB -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-16 h-16 rounded-[1.5rem] bg-primary-container flex items-center justify-center text-on-primary-container transition-transform group-hover:scale-105 shadow-md -mt-1">
+<span class="material-symbols-outlined text-3xl" data-icon="home_work">home_work</span>
+</div>
+<span class="text-xs font-bold text-center text-primary leading-tight mt-1">Pajak PBB</span>
+</div>
+<!-- Pajak BPHTB -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-14 h-14 rounded-[1.5rem] bg-surface-container-lowest flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined text-2xl" data-icon="real_estate_agent">real_estate_agent</span>
+</div>
+<span class="text-xs font-semibold text-center text-on-surface-variant leading-tight">BPHTB</span>
+</div>
+<!-- Pajak Penerangan -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-14 h-14 rounded-[1.5rem] bg-surface-container-lowest flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined text-2xl" data-icon="lightbulb">lightbulb</span>
+</div>
+<span class="text-xs font-semibold text-center text-on-surface-variant leading-tight">Penerangan</span>
+</div>
+<!-- Pajak Hotel -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-14 h-14 rounded-[1.5rem] bg-surface-container-lowest flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined text-2xl" data-icon="hotel">hotel</span>
+</div>
+<span class="text-xs font-semibold text-center text-on-surface-variant leading-tight">Hotel</span>
+</div>
+<!-- Layanan Lainnya -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-14 h-14 rounded-[1.5rem] bg-surface-container-highest flex items-center justify-center text-on-surface-variant group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined text-2xl" data-icon="apps">apps</span>
+</div>
+<span class="text-xs font-semibold text-center text-on-surface-variant leading-tight">Lainnya</span>
+</div>
+</div>
+</section>
+<!-- Informational / News Section -->
+<section class="flex flex-col gap-4">
+<div class="flex justify-between items-center">
+<h3 class="text-lg font-bold text-on-surface">Info Terbaru</h3>
+<button class="text-sm font-semibold text-primary">Lihat Semua</button>
+</div>
+<div class="bg-surface-container-lowest rounded-[1.5rem] p-4 flex gap-4 items-center shadow-[0_4px_12px_rgba(22,30,19,0.04)] cursor-pointer hover:bg-surface-container-low transition-colors">
+<div class="w-20 h-20 rounded-xl overflow-hidden shrink-0">
+<img alt="News Image" class="w-full h-full object-cover" data-alt="Modern government building with clean architecture during daytime" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqcRtYu-0dmAz7MEYxvBy2KyvRZeSut-kza7azV5CwBPbL4-BWuLtUCQDMFGeLJn9t8AgwfoToobDXhgbotsjqYRwKeqEsT9ookQJ5ViZ3nMTDr0-7CS7XewwPp5CNODdgngwCmSYNDVTRt5MxRtRz1qoZE2ecCHl8u7BRcCD-TYC5P9uPDgawXPhggr7-PFjSfonAwD9T0RLj3W9Nywmq6ZrEAfVh3VKKke2iWqilyKy69VLzHdExd-lAMUB_wtkMA4I6aIg3AIQ"/>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-xs font-medium text-primary bg-primary-container/20 w-fit px-2 py-0.5 rounded-full">Pengumuman</span>
+<h4 class="text-sm font-bold text-on-surface leading-snug line-clamp-2">Diskon Pajak PBB Hingga 20% Berlaku Sampai Akhir Bulan</h4>
+<p class="text-xs text-on-surface-variant mt-1">Hari ini</p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-evenly items-center px-4 pb-8 pt-4 bg-[#FFFFFF]/90 dark:bg-[#161E13]/95 backdrop-blur-[20px] rounded-t-[2.5rem] bg-surface-container-low shadow-[0_-8px_24px_-4px_rgba(22,30,19,0.08)]">
+<!-- Beranda (Active) -->
+<a class="flex flex-col items-center justify-center bg-[#00AA13] text-white rounded-full px-6 py-2 transition-all duration-300 ease-spring active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined text-xl mb-1" data-icon="home_app_logo" data-weight="fill">home_app_logo</span>
+<span class="font-['Plus_Jakarta_SANS'] text-[12px] font-semibold tracking-wide">Beranda</span>
+</a>
+<!-- Layanan (Inactive) -->
+<a class="flex flex-col items-center justify-center text-[#161E13]/50 dark:text-[#EEF7E5]/50 px-4 py-2 hover:text-[#006E08] dark:hover:text-[#00AA13] transition-colors active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined text-xl mb-1" data-icon="grid_view">grid_view</span>
+<span class="font-['Plus_Jakarta_SANS'] text-[12px] font-semibold tracking-wide">Layanan</span>
+</a>
+<!-- Riwayat (Inactive) -->
+<a class="flex flex-col items-center justify-center text-[#161E13]/50 dark:text-[#EEF7E5]/50 px-4 py-2 hover:text-[#006E08] dark:hover:text-[#00AA13] transition-colors active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined text-xl mb-1" data-icon="receipt_long">receipt_long</span>
+<span class="font-['Plus_Jakarta_SANS'] text-[12px] font-semibold tracking-wide">Riwayat</span>
+</a>
+<!-- Profil (Inactive) -->
+<a class="flex flex-col items-center justify-center text-[#161E13]/50 dark:text-[#EEF7E5]/50 px-4 py-2 hover:text-[#006E08] dark:hover:text-[#00AA13] transition-colors active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined text-xl mb-1" data-icon="person">person</span>
+<span class="font-['Plus_Jakarta_SANS'] text-[12px] font-semibold tracking-wide">Profil</span>
+</a>
+</nav>
+</body></html>
